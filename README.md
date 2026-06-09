@@ -39,6 +39,8 @@ public class EmployeeControllerTest {
 В тесте настраиваются тестовые данные с помощью __init-data.sql__ 
 и используется test.properties вместо application.properties.
 
+Тестирование происходит на реальном __postgresql__ сервере.
+
 # Spring Boot RESTful Web Services Integration Testing example #
 
 An example of Integration Testing of RESTful Web Services using Spring Boot’s test framework support. 
