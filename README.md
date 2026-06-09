@@ -37,7 +37,7 @@ public class EmployeeControllerTest {
 ````
 
 В тесте настраиваются тестовые данные с помощью __init-data.sql__ 
-и используется test.properties вместо application.properties.
+и используется __test.properties__ вместо __application.properties__.
 
 Тестирование происходит на реальном __postgresql__ сервере.
 
