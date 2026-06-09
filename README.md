@@ -1,8 +1,16 @@
+# Пример интеграционного теста
+
+````shell
 export JAVA_HOME=/usr/lib/jvm/java-1.8.0-openjdk-amd64
+````
 
+````shell
 ./mvnw spring-boot:run
+````
 
+````shell
 http :8080/rest/employee
+````
 
 Для тестов выполнить (сам проект запускать не нужно!):
 
