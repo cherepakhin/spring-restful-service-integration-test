@@ -1,24 +1,30 @@
 # Пример интеграционного теста
 
+Java 8:
+
 ````shell
 export JAVA_HOME=/usr/lib/jvm/java-1.8.0-openjdk-amd64
 ````
+
+Запуск проекта:
 
 ````shell
 ./mvnw spring-boot:run
 ````
 
+Проверка работоспособности:
+
 ````shell
 http :8080/rest/employee
 ````
 
-Для тестов выполнить (сам проект запускать не нужно!):
+Проведение __интеграционных тестов (сам проект запускать не нужно!)__:
 
 ````shell
 ./mvnw test
 ````
 
-EmployeeControllerTest.java:
+Пример настройки __интеграционного__ теста EmployeeControllerTest.java:
 
 ````java
 @RunWith(SpringRunner.class)
