@@ -1,5 +1,7 @@
 # Пример интеграционного теста
 
+Тестируется REST API с помощью библиотеки __org.springframework.boot.test.web.client.TestRestTemplate__.
+
 Java 8:
 
 ````shell
@@ -33,6 +35,9 @@ http :8080/rest/employee
 @Sql({ "classpath:init-data.sql" })
 public class EmployeeControllerTest {
 ````
+
+В тесте настраиваются тестовые данные с помощью __init-data.sql__ 
+и используется test.properties вместо application.properties.
 
 # Spring Boot RESTful Web Services Integration Testing example #
 
